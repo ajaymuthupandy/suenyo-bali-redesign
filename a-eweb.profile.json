@@ -1,0 +1,30 @@
+{
+  "site": "suenyo-bali",
+  "originalUrl": "https://suenyo-bali.com",
+  "originalDomain": "suenyo-bali.com",
+  "siteType": "single-page",
+  "industry": "eco-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Raleway", "allowed": ["Raleway"], "maxFamilies": 1 },
+  "colours": { "brand": ["#1b241c", "#efeee6"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.28,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#65 Immersive Full-Screen UI", "#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": ["Original Raleway font and full-size client photography hosted locally."]
+}

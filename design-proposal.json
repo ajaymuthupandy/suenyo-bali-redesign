@@ -1,0 +1,18 @@
+{
+  "site": "suenyo-bali",
+  "industry": "eco-retreat",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#65 Immersive Full-Screen UI", "#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Raleway"],
+  "palette": ["#1b241c", "#efeee6"],
+  "hero": "full-bleed aerial bamboo pavilion photograph with a giant arched image aperture and floating wordmark",
+  "sections": ["cinematic arch hero", "three-plane photographic story", "interactive five-pavilion stage", "three-panel experience mosaic", "split culinary composition", "horizontal wellness immersion", "compact reservation stage"],
+  "motifs": ["parabolic bamboo arches", "concentric contour lines"],
+  "components": ["PavilionStage", "ArchReveal", "ReservationDialog", "LayeredPhoto"],
+  "header": "sticky forest glass, original wordmark left, navigation right",
+  "footer": "single compact forest row"
+}

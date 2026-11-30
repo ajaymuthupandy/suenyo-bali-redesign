@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+qa/
+qa-live/
+audit/
+assets-original/
+.vercel/
+*.log
+.env*
